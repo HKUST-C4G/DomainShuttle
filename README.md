@@ -3,11 +3,10 @@
 
 <h1>DomainShuttle: Freeform Open Domain Subject-driven Text-to-video Generation</h1>
 
-[**Nan Chen†**](https://cn-makers.github.io/) ·**Yiyang Cai†** · **Weinan Jia** · **Zhuowei Chen** · **Wen Zhou‡** · **Wenhan Luo**<sup>&#9993;</sup>
+[**Nan Chen†**](https://cn-makers.github.io/) ·**Yiyang Cai†** · **Weinan Jia** · **Zhuowei Chen** · **Wen Zhou** · **Wenhan Luo**<sup>&#9993;</sup>
 
 
 <sup>†</sup>Equal Contribution.
-<sup>‡</sup>Project Leader
 <sup>&#9993;</sup>Corresponding Author
 
 
