@@ -1,9 +1,9 @@
 <div align="center">
 
 
-<h1>DomainShuttle: Freeform Open Domain Subject-driven Text-to-video Generation</h1>
+<h1>DomainShuttle: Toward Generalizable Cross-Domain Subject-driven Video Generation</h1>
 
-[**Nan Chen†**](https://cn-makers.github.io/) ·**Yiyang Cai†** · **Weinan Jia** · **Zhuowei Chen** · **Wen Zhou** · **Wenhan Luo**<sup>&#9993;</sup>
+[**Nan Chen†**](https://cn-makers.github.io/) ·**Yiyang Cai†** ·**Rongchang Xie** · **Junwen Pan** · **Cheng Chen** · **Weinan Jia** · **Zhuowei Chen** · **Chang Liu** · **Wenhan Luo**<sup>&#9993;</sup>
 
 
 <sup>†</sup>Equal Contribution.
@@ -22,6 +22,7 @@
 </p>
 ## 🔥 Latest News
 
+📖 *Dec 17, 2026:* Our paper was accepted by ICLR 2027.
 
 📖 *Jun 23, 2026:* We release the [technical report](https://arxiv.org/abs/2511.23475).
 
