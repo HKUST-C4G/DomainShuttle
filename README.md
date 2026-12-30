@@ -95,9 +95,7 @@ bash run_wan22_domainshuttle.sh
 
 We provide some test cases in test_case folder. You can also try our model with your own data. You can change the reference image in the json file.
 
-
-
-
+The official version of this model is trained and runs inference on NPUs. Due to the review policies of relevant authorities, we are only able to open-source a unofficial inference version on GPU.
 
 
 
